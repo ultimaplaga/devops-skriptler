@@ -1,0 +1,18 @@
+# DevOps Skriptlər
+
+**Müəllif:** Abbas Abusatdarov
+
+Bu repozitoriyada Dərs 5 çərçivəsində hazırlanmış Bash skriptləri saxlanılır.
+
+## Skriptlər
+
+- `yoxla.sh` – sistemdəki servislərin yoxlanılması.
+- `yedek.sh` – ehtiyat nüsxənin yaradılması.
+- `haqqimda.sh` – müəllif haqqında məlumat.
+
+## İstifadə olunan texnologiyalar
+
+- Linux
+- Bash
+- Git
+- GitHub
