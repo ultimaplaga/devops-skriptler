@@ -1,7 +1,7 @@
 #!/bin/bash
 
 echo "=============================="
-echo "      SERVIS YOXLAMA"
+echo "  LİNUX SERVIS YOXLAMASI"
 echo "=============================="
 
 read -p "Yoxlanilacaq servisin adini daxil edin: " servis
