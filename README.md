@@ -21,3 +21,10 @@ Bu repozitoriyada Dərs 5 çərçivəsində hazırlanmış Bash skriptləri saxl
 - yedek.sh – Fayl və qovluqların ehtiyat nüsxəsini yaradır.
 - haqqimda.sh – İstifadəçi məlumatlarını göstərir.
 - vaxt.sh – Serverin işləmə müddətini göstərir.
+## İstifadə
+
+### Reponu klonlamaq
+
+```bash
+git clone https://github.com/GITHUB-USERNAME/devops-skriptler.git
+cd devops-skriptler
