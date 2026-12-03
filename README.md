@@ -1,4 +1,4 @@
-# DevOps Skriptlər
+# Şirkətin DevOps alətləri
 
 **Müəllif:** Abbas Abusatdarov
 
