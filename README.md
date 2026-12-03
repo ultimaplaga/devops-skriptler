@@ -1,5 +1,4 @@
-# Şirkətin DevOps alətləri
-
+# Şirkətin DevOps alətləri və server yoxlama skriptləri
 **Müəllif:** Abbas Abusatdarov
 
 Bu repozitoriyada Dərs 5 çərçivəsində hazırlanmış Bash skriptləri saxlanılır.
