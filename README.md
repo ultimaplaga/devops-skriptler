@@ -16,3 +16,9 @@ Bu repozitoriyada Dərs 5 çərçivəsində hazırlanmış Bash skriptləri saxl
 - Bash
 - Git
 - GitHub
+## Skriptlər
+
+- yoxla.sh – Linux servislərini yoxlayır.
+- yedek.sh – Fayl və qovluqların ehtiyat nüsxəsini yaradır.
+- haqqimda.sh – İstifadəçi məlumatlarını göstərir.
+- vaxt.sh – Serverin işləmə müddətini göstərir.
