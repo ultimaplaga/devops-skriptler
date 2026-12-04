@@ -26,5 +26,5 @@ Bu repozitoriyada Dərs 5 çərçivəsində hazırlanmış Bash skriptləri saxl
 ### Reponu klonlamaq
 
 ```bash
-git clone https://github.com/GITHUB-USERNAME/devops-skriptler.git
+git clone https://github.com/ultimaplaga/devops-skriptler.git
 cd devops-skriptler
